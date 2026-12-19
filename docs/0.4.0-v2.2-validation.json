@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "file_details": {
+    "0.4.0-multi-agent-roles-skills-master-spec.md": {
+      "bytes": 77994,
+      "lines": 444,
+      "sha256": "2357a3418116721dbb6bf87d43baf2eb6a10d49c18b973c696aea98ea345f7fc",
+      "bad_links": [],
+      "control_chars": []
+    },
+    "0.4.0-verification-matrix-v2.md": {
+      "bytes": 25217,
+      "lines": 195,
+      "sha256": "ce1724b4422ec781dfdda65de37c1a583ebc61f97c314e768a6f4638aca9ad5d",
+      "bad_links": [],
+      "control_chars": []
+    },
+    "0.4.0-design-review-and-closure-v2.md": {
+      "bytes": 15106,
+      "lines": 134,
+      "sha256": "78d5ba78298fda96d1e82457b50983cc2c07512a3a6e5f4f575684c042b84f68",
+      "bad_links": [],
+      "control_chars": []
+    }
+  },
+  "scenario_counts": {
+    "T": 34,
+    "I": 26,
+    "R": 24,
+    "X": 20
+  },
+  "total_new_scenarios": 104,
+  "legacy_baseline": 168,
+  "base1_planned": 270,
+  "full_planned": 272,
+  "tests_executed": 0,
+  "notes": "Csak Markdown szerkezeti és ellentmondásokat kereső ellenőrzés; nem futtattunk Codex/Marveen rendszertesztet.",
+  "errors": []
+}
